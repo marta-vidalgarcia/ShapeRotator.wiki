@@ -77,10 +77,10 @@ During this step, each structure will be translated to the point of origin so th
 
 
 ![Translate_1](https://github.com/marta-vidalgarcia/ShapeRotator/blob/master/Fig_translate_simple.png)
-_Translation for a single-point articulated structure_
+                Translation for a single-point articulated structure
 
 
-                _Translation for a double-point articulated structure_
+_Translation for a double-point articulated structure_
 
 
 `data.1_t <- translate (T = data_1, landmark = landmark_A)`
