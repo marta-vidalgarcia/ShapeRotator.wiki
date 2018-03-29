@@ -38,6 +38,8 @@ website: [http://marta-vidal-garcia.weebly.com](http://marta-vidal-garcia.weebly
 
 `install _ github(“marta-vidalgarcia/ShapeRotator”)`
 
+***
+
 ## Importing a dataset
 We first import the two datasets to joing using the R package _geomorph_
 
@@ -66,6 +68,8 @@ For [double.rotation()](https://github.com/marta-vidalgarcia/ShapeRotator/wiki/d
 
 
 
+***
+
 ## Translating
 During this step, each structure will be translated to the point of origin so that  ̃p0 =(0,0,0); thus, the distance from the coordinates of landmark A (Ax, Ay, Az) is substracted from all the landmarks in all specimens, for example (Nx − Ax, Ny – Ay, Nz – Az) for landmark N. This translation is made with the function _translate_()
 
@@ -79,6 +83,8 @@ For the second dataset:
 `data.2_t <- translate (T=data_2, landmark = landmark_E)` for the _double.rotation()_
 
 
+
+***
 
 ## Rotating
 Please choose how to proceed: [simple.rotation()](https://github.com/marta-vidalgarcia/ShapeRotator/wiki/Simple-rotation) OR [double.rotation()](https://github.com/marta-vidalgarcia/ShapeRotator/wiki/double.rotation())
