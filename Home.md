@@ -80,7 +80,7 @@ During this step, each structure will be translated to the point of origin so th
 _Translation for a single-point articulated structure_
 
 
-_Translation for a double-point articulated structure_
+                _Translation for a double-point articulated structure_
 
 
 `data.1_t <- translate (T = data_1, landmark = landmark_A)`
