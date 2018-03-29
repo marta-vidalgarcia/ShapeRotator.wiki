@@ -25,6 +25,9 @@ For example, if we wanted to import a tps file we would do the following:
 For more help on importing the GM datasets, please see Adams et al. (2017) and the associated help files in _geomorph_. Please note that this method also works for semilandmarks.
 
 ## Selecting landmarks and rotation axes
+You will need to select different number of landmarks and the associated rotation axes depending on whether you would like to perform a [simple.rotation()](https://github.com/marta-vidalgarcia/ShapeRotator/wiki/Simple-rotation) OR a [double.rotation()](https://github.com/marta-vidalgarcia/ShapeRotator/wiki/double.rotation())
+
+![Fig.1](https://github.com/marta-vidalgarcia/ShapeRotator/blob/master/Fig.1.png)
 
 For [simple.rotation()](https://github.com/marta-vidalgarcia/ShapeRotator/wiki/Simple-rotation) each structure needs to have three selected landmarks: landmarks A, B, C for data_1 and landmarks D, E, F for data_2.
 For [double.rotation()](https://github.com/marta-vidalgarcia/ShapeRotator/wiki/double.rotation()) we will need an extra landmark (landmarks A, B, C, D for data_1 and landmarks E, F, G, H for data_2).
@@ -32,12 +35,13 @@ For [double.rotation()](https://github.com/marta-vidalgarcia/ShapeRotator/wiki/d
 ## Translating
 During this step, each structure will be translated to the point of origin so that  ̃p0 =(0,0,0); thus, the distance from the coordinates of landmark A (Ax, Ay, Az) is substracted from all the landmarks in all specimens, for example (Nx − Ax, Ny – Ay, Nz – Az) for landmark N. This translation is made with the function _translate_()
 
-`data.1_t <- translate (T=data_1, landmark=landmarkA)`
+`data.1_t <- translate (T = data_1, landmark = landmark_A)`
 
 For the second dataset
-`data.2_t <- translate (T=data_2, landmark=landmarkA)`
+`data.2_t <- translate (T = data_2, landmark = landmark_D)` for the _simple.rotation()_
 
+`data.2_t <- translate (T=data_2, landmark = landmark_E)` for the _double.rotation()_
 
-![Fig.1](https://github.com/marta-vidalgarcia/ShapeRotator/blob/master/Fig.1.png)
+## Rotating
+Please choose how to proceed: [simple.rotation()](https://github.com/marta-vidalgarcia/ShapeRotator/wiki/Simple-rotation) OR [double.rotation()](https://github.com/marta-vidalgarcia/ShapeRotator/wiki/double.rotation())
 
-Please choose which action to perform: [simple.rotation()](https://github.com/marta-vidalgarcia/ShapeRotator/wiki/Simple-rotation) OR [double.rotation()](https://github.com/marta-vidalgarcia/ShapeRotator/wiki/double.rotation())
