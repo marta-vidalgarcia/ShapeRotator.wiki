@@ -32,15 +32,21 @@ You will need to select different number of landmarks and the associated rotatio
 For [simple.rotation()](https://github.com/marta-vidalgarcia/ShapeRotator/wiki/Simple-rotation) each structure needs to have three selected landmarks: landmarks A, B, C for data_1 and landmarks D, E, F for data_2.
 For [double.rotation()](https://github.com/marta-vidalgarcia/ShapeRotator/wiki/double.rotation()) we will need an extra landmark (landmarks A, B, C, D for data_1 and landmarks E, F, G, H for data_2).
 
+
+
 ## Translating
 During this step, each structure will be translated to the point of origin so that  ̃p0 =(0,0,0); thus, the distance from the coordinates of landmark A (Ax, Ay, Az) is substracted from all the landmarks in all specimens, for example (Nx − Ax, Ny – Ay, Nz – Az) for landmark N. This translation is made with the function _translate_()
 
 `data.1_t <- translate (T = data_1, landmark = landmark_A)`
 
-For the second dataset
+
+For the second dataset:
+
 `data.2_t <- translate (T = data_2, landmark = landmark_D)` for the _simple.rotation()_
 
 `data.2_t <- translate (T=data_2, landmark = landmark_E)` for the _double.rotation()_
+
+
 
 ## Rotating
 Please choose how to proceed: [simple.rotation()](https://github.com/marta-vidalgarcia/ShapeRotator/wiki/Simple-rotation) OR [double.rotation()](https://github.com/marta-vidalgarcia/ShapeRotator/wiki/double.rotation())
