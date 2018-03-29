@@ -16,9 +16,12 @@ If you have any questions you can contact Marta Vidal-García at **marta.vidalga
 
 
 
+***
+
 Citation:
 M. Vidal-García, L. Bandara and J.S. Keogh. ShapeRotator: An R tool for standardized rigid rotations of articulated three-dimensional structures with application for geometric morphometrics. Ecology and Evolution. _In press._
 DOI: 10.1002/ece3.4018
+
 
 
 
