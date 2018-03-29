@@ -29,10 +29,15 @@ You will need to select different number of landmarks and the associated rotatio
 
 ![Fig.1](https://github.com/marta-vidalgarcia/ShapeRotator/blob/master/Fig.1.png)
 
+
 For [simple.rotation()](https://github.com/marta-vidalgarcia/ShapeRotator/wiki/Simple-rotation) each structure needs to have three selected landmarks: landmarks A, B, C for data_1 and landmarks D, E, F for data_2.
 For [double.rotation()](https://github.com/marta-vidalgarcia/ShapeRotator/wiki/double.rotation()) we will need an extra landmark (landmarks A, B, C, D for data_1 and landmarks E, F, G, H for data_2).
 
+
+
 ![Application of a translation -translate()- and the 3D rigid rotation method simple.rotation() in a simple-point articulation (e.g., humerus and radioulna) for three different “specimens,” by rotating articulated structures to a standardized position relative to each other. Application of the translation -translate()- and the 3D rigid rotation method double.rotation() in a double-point articulation for three different “specimens” (e.g., skull and mandibles).](https://github.com/marta-vidalgarcia/ShapeRotator/blob/master/Fig.%202_AB.png)
+
+
 
 ## Translating
 During this step, each structure will be translated to the point of origin so that  ̃p0 =(0,0,0); thus, the distance from the coordinates of landmark A (Ax, Ay, Az) is substracted from all the landmarks in all specimens, for example (Nx − Ax, Ny – Ay, Nz – Az) for landmark N. This translation is made with the function _translate_()
