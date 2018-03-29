@@ -113,4 +113,4 @@ Please note that the default is to set the origin point to, but this can be chan
 ***
 
 ## Rotating
-Please choose how to proceed: [simple.rotation()](https://github.com/marta-vidalgarcia/ShapeRotator/wiki/Simple-rotation) OR [double.rotation()](https://github.com/marta-vidalgarcia/ShapeRotator/wiki/double.rotation())
+Please choose how to proceed: [simple.rotation()](https://github.com/marta-vidalgarcia/ShapeRotator/wiki/simple.rotation()) OR [double.rotation()](https://github.com/marta-vidalgarcia/ShapeRotator/wiki/double.rotation())
