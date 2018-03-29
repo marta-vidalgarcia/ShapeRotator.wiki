@@ -85,6 +85,12 @@ For the second dataset:
 `data.2_t <- translate (T=data_2, landmark = landmark_E)` for the _double.rotation()_
 
 
+Please note that the default is to set the origin point to, but this can be changed to another origin point. For example, to the point **_c(1, 3, 5)_**:
+
+`data.1 _ t <- translate (T=data _ 1, landmark=landmarkA, origin = c(1,3,5))`
+
+`data.2 _ t <- translate (T=data _ 2, landmark=landmarkD, origin = c(1,3,5))`
+
 
 ***
 
