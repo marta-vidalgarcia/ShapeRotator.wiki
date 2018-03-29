@@ -22,9 +22,13 @@ For example, if we wanted to import a tps file we would do the following:
 
 `data_2 <- readland.tps(“data_2.tps”, specID = “ID”, readcurves = F)`
 
+For more help on importing the GM datasets, please see Adams et al. (2017) and the associated help files in _geomorph_. Please note that this method also works for semilandmarks.
 
-data.1_t <- translate (T=data_1, landmark=landmarkA)
+## Translating
+During this step, each structure will be translated to the point of origin so that ̃p0 =(0,0,0); thus, the distance from the coordinates of landmark_a (Ax, Ay, Az) is substracted from all the landmarks in all specimens, for example (Nx − Ax, Ny – Ay, Nz – Az) for landmark N. This translation is made with the function _translate_()
+
+`data.1_t <- translate (T=data_1, landmark=landmarkA)`
 
 
-These two GM datasets
+
 
