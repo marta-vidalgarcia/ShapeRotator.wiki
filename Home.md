@@ -53,6 +53,8 @@ For example, if we wanted to import a tps file we would do the following:
 
 For more help on importing the GM datasets, please see Adams et al. (2017) and the associated help files in _geomorph_. Please note that this method also works for semilandmarks.
 
+***
+
 ## Selecting landmarks and rotation axes
 You will need to select different number of landmarks and the associated rotation axes depending on whether you would like to perform a [simple.rotation()](https://github.com/marta-vidalgarcia/ShapeRotator/wiki/Simple-rotation) OR a [double.rotation()](https://github.com/marta-vidalgarcia/ShapeRotator/wiki/double.rotation())
 
