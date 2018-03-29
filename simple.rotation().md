@@ -2,7 +2,7 @@
 
 _Rotation method exemplified for simple.rotation() by depicting the plane spanned by the already translated point p0 and A. Please note that p0 depicts the origin point (0, 0, 0). The rotated resulting point pM, landmarks B, C, D, E, and F, and angle θT (desired angle between the two structures) are also depicted:_
 
-
+![Rotation_simple](https://github.com/marta-vidalgarcia/ShapeRotator/blob/master/Simple_rotation.png)
 
 In the rotation step, we will use the function simple.rotation() in order to rigidly rotate the two structures of example A to the desired angle (in degrees), as it follows:
 
