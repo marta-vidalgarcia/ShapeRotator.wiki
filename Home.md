@@ -38,5 +38,6 @@ For the second dataset
 `data.2_t <- translate (T=data_2, landmark=landmarkA)`
 
 
+![Fig.1](https://www.dropbox.com/s/prlow7i6wp4xpe9/Screen%20Shot%202018-03-29%20at%204.01.29%20PM.png?dl=0)
 
 Please choose which action to perform: [simple.rotation()](https://github.com/marta-vidalgarcia/ShapeRotator/wiki/Simple-rotation) OR [double.rotation()](https://github.com/marta-vidalgarcia/ShapeRotator/wiki/double.rotation())
