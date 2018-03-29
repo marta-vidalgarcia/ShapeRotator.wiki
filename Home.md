@@ -73,7 +73,15 @@ For [double.rotation()](https://github.com/marta-vidalgarcia/ShapeRotator/wiki/d
 ***
 
 ## Translating
-During this step, each structure will be translated to the point of origin so that  ̃p0 =(0,0,0); thus, the distance from the coordinates of landmark A (Ax, Ay, Az) is substracted from all the landmarks in all specimens, for example (Nx − Ax, Ny – Ay, Nz – Az) for landmark N. This translation is made with the function _translate_()
+During this step, each structure will be translated to the point of origin so that  ̃p0 =(0,0,0); thus, the distance from the coordinates of landmark A (Ax, Ay, Az) is substracted from all the landmarks in all specimens, for example (Nx − Ax, Ny – Ay, Nz – Az) for landmark N. This translation is made with the function _translate_().
+
+
+![Translate_1](https://github.com/marta-vidalgarcia/ShapeRotator/blob/master/Fig_translate_simple.png)
+_Translation for a single-point articulated structure_
+
+
+_Translation for a double-point articulated structure_
+
 
 `data.1_t <- translate (T = data_1, landmark = landmark_A)`
 
