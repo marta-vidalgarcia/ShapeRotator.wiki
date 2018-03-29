@@ -30,5 +30,4 @@ During this step, each structure will be translated to the point of origin so th
 `data.1_t <- translate (T=data_1, landmark=landmarkA)`
 
 
-[simple.rotation()](https://github.com/marta-vidalgarcia/ShapeRotator/wiki/Simple-rotation)
-
+Please choose which action to perform: [simple.rotation()](https://github.com/marta-vidalgarcia/ShapeRotator/wiki/Simple-rotation) OR [double.rotation()](https://github.com/marta-vidalgarcia/ShapeRotator/wiki/double.rotation())
