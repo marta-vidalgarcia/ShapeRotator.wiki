@@ -33,10 +33,10 @@ website: [http://marta-vidal-garcia.weebly.com](http://marta-vidal-garcia.weebly
 
 ## To install the ShapeRotator R-tool from Github using devtools:
 `install.packages("devtools")`
-
 `library(devtools)`
 
-`install _ github(“marta-vidalgarcia/ShapeRotator”)`
+`install_github("marta-vidalgarcia/ShapeRotator")`
+`library(ShapeRotator)`
 
 ***
 
